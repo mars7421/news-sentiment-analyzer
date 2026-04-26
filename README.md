@@ -111,8 +111,6 @@ TfidfVectorizer(max_features=5000)
   
 ## 📈 주요 실험 결과
 
-## 📈 주요 실험 결과
-
 | 실험 | 설정 | Accuracy | 특징 |
 |------|------|----------|------|
 | Baseline | TF-IDF (5000) | 0.778 | 기준 모델 |
@@ -219,9 +217,9 @@ pip install -r requirements.txt
   
 ### 4️⃣ 데이터 준비
 
-/data
- ├─ ratings_train.txt
- └─ ratings_test.txt
+/data  
+ ├─ ratings_train.txt  
+ └─ ratings_test.txt  
   
 --- 
   

@@ -81,7 +81,7 @@ TfidfVectorizer(max_features=5000)
   
 ---
   
-## 4️⃣ 모델 학습
+### 4️⃣ 모델 학습
 
 - Logistic Regression (baseline + tuned)
 - Naive Bayes
@@ -89,7 +89,7 @@ TfidfVectorizer(max_features=5000)
   
 ---
   
-## 5️⃣ 하이퍼파라미터 실험
+### 5️⃣ 하이퍼파라미터 실험
 
 ### 📌 max_features 변화 실험
 
